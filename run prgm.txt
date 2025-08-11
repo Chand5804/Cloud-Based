@@ -1,0 +1,11 @@
+/*
+command prompt(1st)
+C:\Users\cchan\OneDrive\Desktop\Program Files>py -3.12 -m venv venv
+
+vs code(next)
+C:\Users\cchan\OneDrive\Desktop\cc> pip install --use-deprecated=legacy-resolver -r requirements.txt
+
+C:\Users\cchan\OneDrive\Desktop\cc>  python app.py
+
+
+*/
